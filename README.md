@@ -1,3 +1,7 @@
+# Archive
+
+Note that we have archived this app as it has a number of vulnerabilities due to outdated dependency versions we have not addressed.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
